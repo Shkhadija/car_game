@@ -1,0 +1,17 @@
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\obj\Debug\net8.0-windows\Tapsiriqq10.Form1.resources
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\obj\Debug\net8.0-windows\Tapsiriqq10.Properties.Resources.resources
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\obj\Debug\net8.0-windows\Tapsiriqq10.csproj.GenerateResource.cache
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\obj\Debug\net8.0-windows\Tapsiriqq10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\obj\Debug\net8.0-windows\Tapsiriqq10.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\obj\Debug\net8.0-windows\Tapsiriqq10.AssemblyInfo.cs
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\obj\Debug\net8.0-windows\Tapsiriqq10.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\bin\Debug\net8.0-windows\Tapsiriqq10.exe
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\bin\Debug\net8.0-windows\Tapsiriqq10.deps.json
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\bin\Debug\net8.0-windows\Tapsiriqq10.runtimeconfig.json
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\bin\Debug\net8.0-windows\Tapsiriqq10.dll
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\bin\Debug\net8.0-windows\Tapsiriqq10.pdb
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\obj\Debug\net8.0-windows\Tapsiriqq10.dll
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\obj\Debug\net8.0-windows\refint\Tapsiriqq10.dll
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\obj\Debug\net8.0-windows\Tapsiriqq10.pdb
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\obj\Debug\net8.0-windows\Tapsiriqq10.genruntimeconfig.cache
+C:\Users\LENOVO\Documents\Tapsiriqq10\Tapsiriqq10\obj\Debug\net8.0-windows\ref\Tapsiriqq10.dll
